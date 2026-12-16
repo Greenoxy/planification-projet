@@ -3,7 +3,7 @@ J2 après-midi, 120 min
 
 Thomas se demande si l'équipe aura vraiment le temps, avec Noël et les congés.
 
-Ouvrez TP4/donnees.md.
+Ouvrez TP4/donnees.md.  test
 
 Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP3.gan.
 
