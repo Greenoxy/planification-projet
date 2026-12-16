@@ -10,10 +10,10 @@ Jours ouvrés du 07/12/2026 au 26/02/2027, mois par mois :
 
 | periode | jours_ouvres |
 |---|---|
-| 12/2026 | TODO(TP4.1-a) |
-| 01/2027 | TODO(TP4.1-a) |
-| 02/2027 | TODO(TP4.1-a) |
-| total | TODO(TP4.1-a) |
+| 12/2026 | 14 |
+| 01/2027 | 20 |
+| 02/2027 | 20 |
+| total | 54 |
 
 Jours non travaillés (fériés, fermeture, absences) :
 
