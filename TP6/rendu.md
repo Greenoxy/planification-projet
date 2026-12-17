@@ -7,10 +7,10 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 | theme | concerne | raison | ajout |
 |---|---|---|---|
 | données personnelles | OUI | Traitement des données client | C1 |
-| accessibilité | OUI | Accès a la plateforme   | TODO(TP6.1-b) |
+| accessibilité | OUI | Accès a la plateforme   | C3|
 | paiement | OUI | Paiement sur la plateforme  | TODO(TP6.1-b) |
 | sécurité | OUI | Sécurisation des données | C2 |
-| délais de validation externes | OUI | Validation d'Odile | C3 |
+| délais de validation externes | OUI | Validation d'Odile | |
 
 Dans la colonne « ajout », écrivez l'id et le nom de la tâche ou du jalon ajouté. C1 à C3 sont donnés ; vos nouvelles tâches s'appellent C4, C5…, vos nouveaux jalons J5, J6…. Écrivez « — » si le thème ne vous concerne pas.
 
