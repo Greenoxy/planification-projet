@@ -27,15 +27,21 @@ Dans planning.gan, chaque obligation concernée devient une tâche ou un jalon, 
 
 ### Constat
 
-TODO(TP6.2-a)
+- Information des clients sur leurs données
+  
+- Revue de sécurité
+  
+- Vérification de l'accessibilité
 
 ### Impact
 
-TODO(TP6.2-b)
+C1: jours de retard : 4, 5 jours, cout 1000euros C2: jours de retard : 2, 7 jours, cout 1000euros C2: jours de retard : 2, 7 jours, cout 1000euros
+
+Total: JR: 8j JPR:1j Cout: 4000 euros
 
 ### Décision demandée
 
-TODO(TP6.2-c)
+Ne rien installer en production avant la validation d'Odile
 
 
 ## Bonus
