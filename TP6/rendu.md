@@ -16,6 +16,8 @@ C4 = Attestation du prestataire de paiement
 
 C5 = Validation de la conformitée par Odile 
 
+J5 = Conformité validée
+
 Dans la colonne « ajout », écrivez l'id et le nom de la tâche ou du jalon ajouté. C1 à C3 sont donnés ; vos nouvelles tâches s'appellent C4, C5…, vos nouveaux jalons J5, J6…. Écrivez « — » si le thème ne vous concerne pas.
 
 Dans planning.gan, chaque obligation concernée devient une tâche ou un jalon, avec l'id écrit ci-dessus. La fin de la validation d'Odile est un jalon daté.
