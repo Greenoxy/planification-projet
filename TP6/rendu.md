@@ -13,6 +13,7 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 | délais de validation externes | OUI | Validation d'Odile | C5 |
 
 C4 = Attestation du prestataire de paiement 
+
 C5 = Validation de la conformitée par Odile 
 
 Dans la colonne « ajout », écrivez l'id et le nom de la tâche ou du jalon ajouté. C1 à C3 sont donnés ; vos nouvelles tâches s'appellent C4, C5…, vos nouveaux jalons J5, J6…. Écrivez « — » si le thème ne vous concerne pas.
