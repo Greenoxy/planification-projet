@@ -14,8 +14,8 @@ Date de suivi : le 15/01/2027, à la fin de la journée. avancement = fait ÷ (f
 | T2 | 8 | 0 | 100 | 0 |
 | T3 | 6 | 0 | 100 | 0 |
 | T4 | 11 | 3   | 80 | 4 |
-| T6 | 0 |  | TODO(TP7.1-b) | TODO(TP7.1-c) |
-| C1 | TODO(TP7.1-a) | TODO(TP7.1-a) | TODO(TP7.1-b) | TODO(TP7.1-c) |
+| T6 | 4 | 0  | 100 | 0 |
+| C1 | 4 | 0 | 100 | 0 |
 
 Dans planning.gan, saisissez l'avancement de chaque tâche, le même que dans le tableau (propriétés de la tâche, « Avancement »).
 
