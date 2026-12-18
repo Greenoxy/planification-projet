@@ -26,11 +26,12 @@ Dans planning.gan, saisissez l'avancement de chaque tâche, le même que dans le
 
 ### Où on en est
 
-TODO(TP7.2-a)
+Actuellement, L'écran de commande est en phase de finalisation. Les taches dépendantes on été réalisées et T6 est finalisé. Cependant; le prestataire chargé de la livraison du module de paiement annonce un retard de 14 jours. 
 
 ### Ce qui a changé
 
-TODO(TP7.2-b)
+Le retard occasionné par la T4 est de 2 jours, il y a également un retard de 14 jours sur le module de paiement, donc un total de 16 jours. 
+
 
 ### Les risques
 
